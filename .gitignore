@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+output/
+.pypkg/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
